@@ -44,6 +44,8 @@ Menu Items Table
 | name            | string    | not null                  |
 | quantity        | integer   | not null                  |
 
+Orders Table
+
 | Col. name       | Data type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
