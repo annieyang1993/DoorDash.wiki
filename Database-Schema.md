@@ -1,6 +1,6 @@
-Users Table
+users
 
-| Col. name       | Data type | Details                   |
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -10,12 +10,13 @@ Users Table
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
-Restaurants Table
-| Col. name       | Data type | Details                   |
+restaurants
+
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | name            | string    | not null, indexed, unique |
@@ -27,18 +28,20 @@ Restaurants Table
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Menus Table 
-| Col. name       | Data type | Details                   |
+menus
+ 
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | restaurant_id   | integer   | not null, indexed         |
 | item_id         | integer   | not null, indexed         |
 
-restaurant_id references restaurants
-item_id references menu items
+* restaurant_id references restaurants
+* item_id references menu items
 
-Menu Items Table
-| Col. name       | Data type | Details                   |
+menus
+
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | name            | string    | not null                  |
@@ -46,12 +49,12 @@ Menu Items Table
 
 Orders Table
 
-| Col. name       | Data type | Details                   |
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | restaurant_id   | string    | not null                  |
 | item_id         | integer   | not null                  |
 | quantity        | integer   | not null                  |
 
-restaurant_id references Restaurants Table
-item_id references Menu Items Table
+* restaurant_id references restaurants
+* item_id references menu items
