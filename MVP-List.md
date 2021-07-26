@@ -22,7 +22,8 @@ DoorDash is a food ordering website where restaurants can sign up to have their 
 * They will be able to enter address and view restaurants that are closest to their location.
 
 **8. Location tracker of the person who has ordered the food based off of browser IP (Aug 12, 2021)**
-* helps restaurants track which one of their customers are close by for pick-up.  
+* Restaurants can track their customers' locations and see which ones are close by for pick-up.  
 
 **9. Restaurants can track their orders and keep track of which ones have been completed and which ones are new. (Aug 13, 2021)**
-* Restaurants will be able to access a list of orders in their business account and mark as completed when order is filled. 
+* Restaurants are able to access a list of orders in their business account
+* Restaurants are able to mark as completed when order is filled. 
