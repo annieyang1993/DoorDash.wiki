@@ -10,8 +10,8 @@ Sample State:
         email: "gongcha@hotmail.com",
         phone: 646-209-3360,
         location: 26-8 Marina Rd.
-
       },
+
       2: {
         id: 2,
         name: "Kongfu Tea",
@@ -20,6 +20,7 @@ Sample State:
         location: 26-10 Sunset Ave.
       }
     },
+
     items: {
       1: {
          id: 1,
