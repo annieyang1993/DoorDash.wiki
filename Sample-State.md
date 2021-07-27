@@ -1,6 +1,5 @@
 Sample State:
 
-
 {
   entities: {
     restaurants: {
