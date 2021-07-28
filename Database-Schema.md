@@ -53,6 +53,7 @@
 |`item_id`        | integer   | not null                  |
 |`quantity`       | integer   | not null                  |
 |`user_id`        | integer   | not null                  |
+|`created_at`     | datetime  | not null                  |
 |`checked_out?    | boolean   | not null                  |
 |`filled?`        | boolean   | not null                  |
 
