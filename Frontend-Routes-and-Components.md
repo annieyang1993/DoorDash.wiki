@@ -11,21 +11,21 @@
 > * SessionForm
 
 * /feed
- * RestaurantIndex
-  * RestaurantIndexMenu
-   * RestaurantIndexMenuItem
+> * RestaurantIndex
+> > * RestaurantIndexMenu
+> > > * RestaurantIndexMenuItem
  
 * /users/:userId
- * ProfileComponent
+> * ProfileComponent
 
 * /restaurants/:restaurantId
- * ProfileComponent
- * RestaurantMenu
-  * RestaurantMenuItem
+> * ProfileComponent
+> * RestaurantMenu
+> > > * RestaurantMenuItem
 
 * /items/new
- * ItemForm
+> * ItemForm
 * /items/:itemId
- * ItemShow
+> * ItemShow
 * /items/:itemId/edit
- * ItemForm
+> * ItemForm
