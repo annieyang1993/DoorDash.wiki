@@ -1,8 +1,10 @@
 
-
 {
-  entities: {
+
+entities: {
+
     restaurants: {
+
       1: {
          id: 1,
          name: "Gongcha",
@@ -55,13 +57,17 @@
         location: "28-40 Jackson Ave."
     },
   },
+
   ui: {
     loading: true/false,
     modal: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     restaurantForm: ["Restaurant location cannot be blank"],
   },
+
   session: { currentUserId: 25 }
+
 }
