@@ -1,14 +1,14 @@
 
 * /
-**Splash
+> * Splash
 * /login-user
- - SessionForm
+>  * SessionForm
 * /signup-user
- - SessionForm
+> * SessionForm
 * /login-restaurant
- - SessionForm
+> * SessionForm
 * /signup-restaurant
- - SessionForm
+> * SessionForm
 
 * /feed
  * RestaurantIndex
