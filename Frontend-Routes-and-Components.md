@@ -1,14 +1,14 @@
 
-* /
-> * Splash
-* /login-user
->  * SessionForm
-* /signup-user
-> * SessionForm
-* /login-restaurant
-> * SessionForm
-* /signup-restaurant
-> * SessionForm
+* `/`
+> * `Splash`
+* `/login-user`
+>  * `SessionForm`
+* `/signup-user`
+> * `SessionForm`
+* `/login-restaurant`
+> * `SessionForm`
+* `/signup-restaurant`
+> * `SessionForm`
 
 * /feed
 > * RestaurantIndex
