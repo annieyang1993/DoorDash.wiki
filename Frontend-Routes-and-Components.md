@@ -1,20 +1,31 @@
 
 * /
-> * Splash
-* /login
-* SessionForm
-* /signup
-* SessionForm
+ * Splash
+* /login-user
+ * SessionForm
+* /signup-user
+ * SessionForm
+* /login-restaurant
+ * SessionForm
+* /signup-restaurant
+ * SessionForm
+
 * /feed
-* ChirpIndex
-* ChirpIndexItem
+ * RestaurantIndex
+  * RestaurantIndexMenu
+   * RestaurantIndexMenuItem
+ 
 * /users/:userId
-* ProfileComponent
-* ChirpIndex
-* ChirpIndexItem
-* /chirps/new
-* ChirpForm
-* /chirps/:chirpId
-* ChirpShow
-* /chirps/:chirpId/edit
-* ChirpForm
+ * ProfileComponent
+
+* /restaurants/:restaurantId
+ * ProfileComponent
+ * RestaurantMenu
+  * RestaurantMenuItem
+
+* /items/new
+ * ItemForm
+* /items/:itemId
+ * ItemShow
+* /items/:itemId/edit
+ * ItemForm
