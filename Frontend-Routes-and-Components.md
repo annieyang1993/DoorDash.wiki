@@ -1,6 +1,5 @@
-```
-*  `/`
- * `Splash`
+* `/`
+  * `Splash`
 * `/login-user`
  * `SessionForm`
 * `/signup-user`
@@ -29,4 +28,3 @@
  * `ItemShow`
 * `/items/:itemId/edit`
  * `ItemForm`
-```
