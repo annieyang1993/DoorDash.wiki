@@ -11,9 +11,12 @@
 
 * `/feed`
   * `restaurantIndex`
-    * `restaurantIndexMenu`
-      * `restaurantIndexMenuItem`
   * `orderComponent`
+
+* `/restaurants/:restaurantId`
+  * `profileComponent`
+    * `restaurantMenu`
+      * `restaurantMenuItem`
  
 * `/users/:userId`
   * `profileComponent *bonus`
@@ -25,8 +28,3 @@ BONUS ITEMS
   * `itemShow`
 * `/items/:itemId/edit`
   * `itemForm`
-
-* `/restaurants/:restaurantId`
-  * `profileComponent`
-    * `restaurantMenu`
-      * `restaurantMenuItem`
