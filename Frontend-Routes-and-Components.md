@@ -1,30 +1,32 @@
 * `/`
-  * `Splash`
+  * `splash`
 * `/login-user`
- * `SessionForm`
+  * `sessionForm`
 * `/signup-user`
- * `SessionForm`
-* `/login-restaurant`
- * `SessionForm`
-* `/signup-restaurant`
- * `SessionForm`
+  * `sessionForm`
+* `/login-restaurant *bonus`
+  * `sessionForm`
+* `/signup-restaurant *bonus`
+  * `sessionForm`
 
 * `/feed`
- * `RestaurantIndex`
-  * `RestaurantIndexMenu`
-   * `RestaurantIndexMenuItem`
+  * `restaurantIndex`
+    * `restaurantIndexMenu`
+      * `restaurantIndexMenuItem`
+  * `orderComponent`
  
 * `/users/:userId`
- * `ProfileComponent`
+  * `profileComponent *bonus`
+
+BONUS ITEMS
+* `/items/new`
+  * `itemForm`
+* `/items/:itemId`
+  * `itemShow`
+* `/items/:itemId/edit`
+  * `itemForm`
 
 * `/restaurants/:restaurantId`
- * `ProfileComponent`
-  * `RestaurantMenu`
-   * `RestaurantMenuItem`
-
-* `/items/new`
- * `ItemForm`
-* `/items/:itemId`
- * `ItemShow`
-* `/items/:itemId/edit`
- * `ItemForm`
+  * `profileComponent`
+    * `restaurantMenu`
+      * `restaurantMenuItem`
