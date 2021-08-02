@@ -14,9 +14,8 @@
   * `orderComponent`
 
 * `/restaurants/:restaurantId`
-  * `profileComponent`
-    * `restaurantMenu`
-      * `restaurantMenuItem`
+  * `restaurantMenu`
+    * `restaurantMenuItem`
  
 * `/users/:userId`
   * `profileComponent *bonus`
