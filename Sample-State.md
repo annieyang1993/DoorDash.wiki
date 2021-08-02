@@ -27,7 +27,7 @@ entities: {
          id: 1,
          name: "taro slushie",
          quantity: 5,
-         restaurant_id: 1,
+         restaurantId: 1,
          price: 5.99
       }
     },
@@ -35,11 +35,11 @@ entities: {
     orders: {
       1: {
          id: 1,
-         restaurant_id: 1,
-         item_id: 1,
+         restaurantId: 1,
+         itemId: 1,
          quantity: 2,
-         user_id: 11,
-         checked_out?: false,
+         userId: 11,
+         checkedOut?: false,
          filled?: false
       }
     },
