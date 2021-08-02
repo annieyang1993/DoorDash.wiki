@@ -9,16 +9,16 @@ entities: {
          id: 1,
          name: "Gongcha",
          email: "gongcha@hotmail.com",
-         phone: 646-209-3360,
-         location: "26-8 Marina Rd."
+         phone: 000-000-0000,
+         location: "26-8 Marina Rd. New York, United States"
       },
 
       2: {
         id: 2,
         name: "Kongfu Tea",
         email: "kongfu@hotmail.com",
-        phone: 646-210-3360,
-        location: 26-10 Sunset Ave.
+        phone: 000-000-0000,
+        location: "26-8 Marina Rd. New York, United States"
       }
     },
 
